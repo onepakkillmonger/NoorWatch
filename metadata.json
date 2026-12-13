@@ -1,0 +1,12 @@
+{
+  "name": "NoorWatch - Muslim Places Safety & Live Proof",
+  "description": "Real-time safety status of Masajid, halal restaurants, and Islamic markets with WebRTC live stream video proof, community check-ins, and AI safety assessments.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
